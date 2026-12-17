@@ -1,0 +1,343 @@
+{
+  "meta": {
+    "lang": "tr",
+    "title": "VSM Akademi — Spor Lisesi ve BESYO Hazırlık Kursu, Kartal",
+    "description": "Kartal'da spor liseleri, BESYO (ÖZYES) ve spor ortaokulu özel yetenek sınavlarına hazırlık. Parkur, koordinasyon ve hız antrenmanı; gelişim düzenli olarak ölçülür.",
+    "search": "VSM Akademi'nin tanıtım sitesi: Kartal, İstanbul'da spor lisesi ve BESYO özel yetenek sınavlarına hazırlık kursu. Gerçek antrenman fotoğrafları, sınav puanlarının nasıl oluştuğunu gösteren yalın grafikler, ÖZYES parkur şeması, kazanılan okullar ve iletişim bilgileri. Beyaz zemin, lacivert ve mavi renkler, editoryal dergi düzeni."
+  },
+  "brand": {
+    "name": "VSM Akademi",
+    "descriptor": "Spor Liseleri ve BESYO Hazırlık Kursu",
+    "logo": "assets/img/vsm-logo.png"
+  },
+  "contact": {
+    "phoneDisplay": "0542 216 61 25",
+    "phoneHref": "+905422166125",
+    "person": "Vedat Bayçöl",
+    "location": "Kartal, İstanbul",
+    "instagram": {
+      "handle": "@vsmakademi",
+      "url": "https://www.instagram.com/vsmakademi/"
+    }
+  },
+  "nav": [
+    {
+      "label": "Akademi",
+      "href": "#akademi"
+    },
+    {
+      "label": "Programlar",
+      "href": "#programlar"
+    },
+    {
+      "label": "Hazırlık",
+      "href": "#hazirlik"
+    },
+    {
+      "label": "Sonuçlar",
+      "href": "#sonuclar"
+    },
+    {
+      "label": "İletişim",
+      "href": "#iletisim"
+    }
+  ],
+  "hero": {
+    "kicker": "VSM Akademi · Kartal, İstanbul",
+    "title": [
+      "Özel yetenek",
+      "sınavlarına hazırlık."
+    ],
+    "lead": "Spor liseleri, BESYO ve spor ortaokulu sınavlarına hazırlanan öğrenciler için parkur, koordinasyon ve hız antrenmanı.",
+    "cta": "Bilgi almak için arayın",
+    "secondary": {
+      "label": "Programlara bakın",
+      "href": "#programlar"
+    },
+    "photos": [
+      {
+        "src": "assets/img/olcum.jpg",
+        "w": 390,
+        "h": 330,
+        "pos": "50% 50%",
+        "alt": "Mavi formalı bir öğrenci parkurda koşarken, arkada antrenör ve ölçüm cihazı",
+        "caption": "Parkurda hız ölçümü."
+      },
+      {
+        "src": "assets/img/slalom.jpg",
+        "w": 390,
+        "h": 376,
+        "pos": "50% 60%",
+        "alt": "Öğrenci, direkler arasında basketbol topu sürerek yön değiştiriyor",
+        "caption": "Top sürerek direkler arasında yön değiştirme."
+      },
+      {
+        "src": "assets/img/ekip.jpg",
+        "w": 358,
+        "h": 433,
+        "pos": "50% 40%",
+        "alt": "Antrenör ve üç öğrenci spor salonunda parkurun başında duruyor",
+        "caption": "Antrenör ve öğrenciler, parkurun başında."
+      }
+    ]
+  },
+  "academy": {
+    "id": "akademi",
+    "label": "Akademi",
+    "title": [
+      "Her okulun parkuru farklı.",
+      "Hazırlık da ona göre yapılır."
+    ],
+    "body": [
+      "VSM Akademi, Kartal'da spor liseleri, BESYO ve spor ortaokullarının özel yetenek sınavlarına öğrenci hazırlar.",
+      "Spor liselerinde yerleştirme puanının yüzde 70'i yetenek sınavından gelir. Bu yüzden antrenmanın merkezinde parkur var: hedeflenen okulun parkuru çalışılır, süreler ölçülür; koordinasyon, refleks ve denge ayrıca geliştirilir."
+    ],
+    "photo": {
+      "src": "assets/img/top-antrenor.jpg",
+      "w": 390,
+      "h": 436,
+      "alt": "Antrenör yere çömelmiş, basketbol topunu tutarak öğrencilere çalışmayı gösteriyor",
+      "caption": "Antrenör, top sürme çalışmasını gösteriyor."
+    },
+    "points": [
+      {
+        "title": "Okula göre parkur",
+        "text": "Her okulun parkur sistemi farklıdır. Öğrenciler farklı parkurlara ayrı ayrı hazırlanır ve sınav deneyimi kazanır."
+      },
+      {
+        "title": "Düzenli ölçüm",
+        "text": "Hız testi parkurlarıyla öğrencinin gelişimi düzenli olarak ölçülür ve takip edilir."
+      },
+      {
+        "title": "Koordinasyon",
+        "text": "Özel koordinasyon parkurlarıyla refleks, denge ve çeviklik geliştirilir."
+      }
+    ]
+  },
+  "programs": {
+    "id": "programlar",
+    "label": "Programlar",
+    "title": [
+      "Her sınavın puanı",
+      "farklı hesaplanır."
+    ],
+    "intro": "VSM Akademi üç sınava hazırlık verir. Spor lisesi ve BESYO sınavlarında puanın nasıl oluştuğu aşağıda.",
+    "items": [
+      {
+        "name": "Spor liseleri",
+        "text": "Millî Eğitim Bakanlığına bağlı spor liselerinin yetenek sınavlarına hazırlık.",
+        "chartTitle": "Yerleştirme puanı",
+        "parts": [
+          {
+            "label": "Yetenek sınavı",
+            "value": 70
+          },
+          {
+            "label": "Ortaokul başarı puanı (OBP)",
+            "value": 30
+          }
+        ],
+        "notes": [
+          "Yetenek sınavında 50 puanın altında kalan aday başarısız sayılır."
+        ],
+        "source": {
+          "label": "MEB, yetenek sınavıyla öğrenci alan okullar başvuru kılavuzu",
+          "url": "https://meb.gov.tr/yetenek-sinaviyla-ogrenci-alan-okullara-basvuru-kilavuzu-yayimlandi/haber/40880/tr"
+        }
+      },
+      {
+        "name": "BESYO · Spor bilimleri",
+        "text": "Üniversitelerin spor bilimleri programları için ÖSYM'nin yaptığı Özel Yetenek Sınavı'na (ÖZYES) hazırlık.",
+        "chartTitle": "Özel yetenek sınav puanı (ÖYSP)",
+        "parts": [
+          {
+            "label": "Fiziki yeterlilik testi (parkur)",
+            "value": 50
+          },
+          {
+            "label": "Sporcu özgeçmişi",
+            "value": 50
+          }
+        ],
+        "notes": [
+          "Yerleştirme puanına ÖYSP'nin yanında TYT puanı ve OBP de katılır; katsayılar ÖSYM kılavuzunda yer alır.",
+          "Başvuru için TYT puanının en az 100 olması gerekir."
+        ],
+        "source": {
+          "label": "ÖSYM, 2026 ÖZYES Kılavuzu",
+          "url": "https://dokuman.osym.gov.tr/web//2026/7/2026-ozel-yetenek-sinavi-ozyes-kilavuzu-23i749pi.pdf"
+        }
+      },
+      {
+        "name": "Spor ortaokulları",
+        "text": "Spor ortaokullarının yetenek sınavlarına hazırlık. Sınav ve program ayrıntıları için arayabilirsiniz.",
+        "parts": [],
+        "notes": [],
+        "cta": "Bilgi almak için arayın"
+      }
+    ]
+  },
+  "process": {
+    "id": "hazirlik",
+    "label": "Hazırlık",
+    "title": [
+      "Hazırlık ölçümle başlar,",
+      "ölçümle ilerler."
+    ],
+    "intro": "Bir öğrencinin sınava kadar geçtiği aşamalar.",
+    "steps": [
+      {
+        "title": "İlk ölçüm",
+        "text": "Öğrenci parkuru koşar, süresi kaydedilir. Bu süre, sonraki çalışmaların başlangıç noktasıdır.",
+        "photo": {
+          "src": "assets/img/kosu.jpg",
+          "w": 390,
+          "h": 340,
+          "alt": "VSM Akademi tişörtlü öğrenci spor salonunda koşuyor",
+          "caption": "Parkurda koşu."
+        }
+      },
+      {
+        "title": "Hedef okulun parkuru",
+        "text": "Her okulun parkur sistemi farklıdır. Öğrenci, girmek istediği okulun parkurunu sınavdan önce antrenmanda tanır.",
+        "photo": {
+          "src": "assets/img/engel.jpg",
+          "w": 312,
+          "h": 270,
+          "alt": "Mavi formalı öğrenci, iki direk arasındaki engelin üzerinden atlıyor",
+          "caption": "Engel geçişi."
+        }
+      },
+      {
+        "title": "Koordinasyon",
+        "text": "Refleks, denge ve çeviklik; lastik, engel ve huni parkurlarıyla ayrıca çalışılır.",
+        "photo": {
+          "src": "assets/img/koordinasyon.jpg",
+          "w": 390,
+          "h": 226,
+          "alt": "Antrenör, lastik parkurunda adım atan öğrenciye yön gösteriyor",
+          "caption": "Lastik parkurunda antrenörle çalışma."
+        }
+      },
+      {
+        "title": "Yeniden ölçüm",
+        "text": "Süreler düzenli olarak yeniden ölçülür. Gelişim, ilk ölçümle karşılaştırılarak görülür.",
+        "photo": {
+          "src": "assets/img/denge.jpg",
+          "w": 390,
+          "h": 318,
+          "alt": "Öğrenci bankın üzerinden atlıyor, antrenör yanında kollarını açmış bekliyor",
+          "caption": "Bank üzerinden atlama, antrenör gözetiminde."
+        }
+      },
+      {
+        "title": "Sınav",
+        "text": "Spor lisesi sınavları okulların kendi parkurunda, BESYO sınavı ise ÖSYM'nin ÖZYES parkurunda yapılır.",
+        "photo": {
+          "src": "assets/img/ozyes.jpg",
+          "w": 390,
+          "h": 329,
+          "alt": "Öğrenciler kenarda beklerken bir öğrenci ÖZYES parkurundaki platformların başında",
+          "caption": "VSM Akademi'de ÖZYES parkuru çalışması."
+        }
+      }
+    ],
+    "course": {
+      "title": "ÖZYES parkuru",
+      "text": "Spor bilimleri programlarına girişte uygulanan fiziki yeterlilik testi (FYT) tek bir parkurda koşulur.",
+      "stations": [
+        {
+          "label": "Başlangıç",
+          "icon": "start"
+        },
+        {
+          "label": "5 platform atlama",
+          "icon": "platforms"
+        },
+        {
+          "label": "9 huni slalom",
+          "icon": "cones"
+        },
+        {
+          "label": "3 sağlık topu taşıma",
+          "icon": "balls"
+        },
+        {
+          "label": "Bitiş",
+          "icon": "finish"
+        }
+      ],
+      "facts": [
+        "İki hak verilir, iyi olan derece değerlendirilir.",
+        "Puan 100 ile 500 arasındadır; en iyi derece en yüksek puanı alır.",
+        "Parkuru tamamlayamayan ya da 90 saniyeyi aşan aday 0 puan alır."
+      ],
+      "note": "Şematik çizim; ölçekli değildir.",
+      "source": {
+        "label": "ÖSYM, 2026 ÖZYES Kılavuzu",
+        "url": "https://dokuman.osym.gov.tr/web//2026/7/2026-ozel-yetenek-sinavi-ozyes-kilavuzu-23i749pi.pdf"
+      }
+    }
+  },
+  "results": {
+    "id": "sonuclar",
+    "label": "Sonuçlar",
+    "title": [
+      "Kazanılan okullar",
+      "ve bölümler."
+    ],
+    "highschool": {
+      "count": 15,
+      "unit": "öğrenci",
+      "school": "Pendik Koca Yusuf Spor Proje Okulu",
+      "text": "VSM Akademi'den hazırlanan 15 öğrenci Pendik Koca Yusuf Spor Proje Okulu'nu kazandı."
+    },
+    "university": [
+      {
+        "name": null,
+        "photo": "assets/img/p-marmara.jpg",
+        "school": "Marmara Üniversitesi",
+        "program": "Beden Eğitimi ve Spor Öğretmenliği",
+        "note": null
+      },
+      {
+        "name": null,
+        "photo": "assets/img/p-balikesir.jpg",
+        "school": "Balıkesir Üniversitesi",
+        "program": "Beden Eğitimi ve Spor Öğretmenliği",
+        "note": null
+      },
+      {
+        "name": null,
+        "photo": "assets/img/p-gedik.jpg",
+        "school": "İstanbul Gedik Üniversitesi",
+        "program": "Beden Eğitimi ve Spor Öğretmenliği",
+        "note": null
+      },
+      {
+        "name": null,
+        "photo": "assets/img/p-dumlupinar.jpg",
+        "school": "Kütahya Dumlupınar Üniversitesi",
+        "program": "Rekreasyon",
+        "note": null
+      },
+      {
+        "name": null,
+        "photo": "assets/img/p-rumeli.jpg",
+        "school": "İstanbul Rumeli Üniversitesi",
+        "program": "Egzersiz ve Spor Bilimleri",
+        "note": "%100 burslu"
+      }
+    ],
+    "footnote": "Liste, VSM Akademi'nin paylaştığı sonuç duyurularından derlenmiştir."
+  },
+  "contactSection": {
+    "id": "iletisim",
+    "label": "İletişim",
+    "title": [
+      "Bilgi ve kayıt için",
+      "arayın."
+    ],
+    "text": "Programlar, antrenman günleri ve kayıt hakkında telefonla bilgi alabilirsiniz."
+  }
+}

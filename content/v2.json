@@ -1,0 +1,35 @@
+{
+  "meta": {
+    "title": "VSM Akademi — Demo v2",
+    "search": "VSM Akademi web sitesinin koyu ve hareketli ikinci demo sürümü: lacivert zemin, VSM mavisi, kalın dar başlıklar, fotosel ve kronometre animasyonu, kaydırdıkça koşulan ÖZYES parkuru grafiği, kayan fotoğraf galerisi, kazanılan okullar ve iletişim."
+  },
+  "hero": {
+    "kicker": "Kartal / İstanbul",
+    "lines": ["Özel yetenek", "sınavına", "hazırlan."],
+    "accentLine": 2,
+    "lead": "Spor liseleri, BESYO ve spor ortaokulu sınavları için parkur, koordinasyon ve hız antrenmanı. Gelişim düzenli olarak ölçülür.",
+    "timer": { "value": 34.33, "label": "ÖZYES parkuru", "caption": "VSM Akademi antrenmanında koşulan ÖZYES parkuru derecesi, akademinin paylaşımından." },
+    "stats": [
+      { "value": 70, "prefix": "%", "label": "Spor liselerinde yerleştirme puanında yetenek sınavının payı" },
+      { "value": 15, "prefix": "", "label": "Pendik Koca Yusuf Spor Proje Okulu'nu kazanan öğrenci" },
+      { "value": 5, "prefix": "", "label": "Paylaşılan üniversite yerleştirmesi" }
+    ]
+  },
+  "marquee": ["Spor liseleri", "BESYO", "Spor ortaokulu", "ÖZYES", "Parkur", "Koordinasyon", "Hız ölçümü", "Kartal / İstanbul"],
+  "academyStatement": "Her okulun parkuru farklı. Hazırlık da ona göre yapılır: hedeflenen okulun parkuru çalışılır, süreler ölçülür, koordinasyon ayrıca geliştirilir.",
+  "course": {
+    "label": "ÖZYES parkuru",
+    "title": ["Parkur", "adım adım."],
+    "intro": "Spor bilimleri programlarına girişte uygulanan fiziki yeterlilik testi tek bir parkurda koşulur. Kaydırdıkça parkur ilerler.",
+    "stages": [
+      { "key": "start", "title": "Başlangıç", "text": "Adaya iki hak verilir; iyi olan derece değerlendirilir." },
+      { "key": "platforms", "title": "5 platform atlama", "text": "Parkurun ilk istasyonu: beş platformun üzerinden atlanır." },
+      { "key": "cones", "title": "9 huni slalom", "text": "İkinci istasyon: dokuz huninin arasından slalom yapılır." },
+      { "key": "balls", "title": "3 sağlık topu taşıma", "text": "Üçüncü istasyon: üç sağlık topu taşınır." },
+      { "key": "finish", "title": "Bitiş", "text": "Puan 100 ile 500 arasındadır. Parkuru tamamlayamayan ya da 90 saniyeyi aşan aday 0 puan alır." }
+    ],
+    "note": "Şematik çizim; ölçekli değildir. Kaynak: ÖSYM, 2026 ÖZYES Kılavuzu."
+  },
+  "gallery": ["olcum", "slalom", "ekip", "top-antrenor", "kosu", "engel", "koordinasyon", "denge", "ozyes"],
+  "contactBand": ["Bilgi ve kayıt için arayın", "0542 216 61 25"]
+}
