@@ -67,8 +67,8 @@ h1,h2,h3{margin:0}
 }
 
 /* Header */
-.hdr{position:fixed;inset:0 0 auto;z-index:60;transition:background-color .5s var(--ease),box-shadow .5s var(--ease),transform .6s var(--ease)}
-.hdr.scrolled{background:rgba(10,23,48,.82);-webkit-backdrop-filter:saturate(160%) blur(18px);backdrop-filter:saturate(160%) blur(18px);box-shadow:0 1px 0 var(--line)}
+.hdr{position:fixed;inset:0 0 auto;z-index:60;will-change:transform;transition:background-color .5s var(--ease),box-shadow .5s var(--ease),transform .6s var(--ease)}
+.hdr.scrolled{background:rgba(10,23,48,.96);box-shadow:0 1px 0 var(--line)}
 .hdr.hide{transform:translateY(-100%)}
 .hdr .wrap{display:flex;align-items:center;justify-content:space-between;height:76px;gap:24px}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
@@ -100,11 +100,11 @@ h1,h2,h3{margin:0}
 /* 01 Hero */
 .hero{position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;padding:120px 0 clamp(40px,6vh,72px);overflow:hidden;isolation:isolate}
 .hero-bg{position:absolute;inset:0;z-index:-1}
-.hero-bg img{width:100%;height:100%;object-fit:cover;object-position:60% 40%;opacity:.42;transform:scale(1.12);transition:transform 2.6s var(--ease),opacity 1.6s var(--ease)}
+.hero-bg img{will-change:transform;width:100%;height:100%;object-fit:cover;object-position:60% 40%;opacity:.42;transform:scale(1.12);transition:transform 2.6s var(--ease),opacity 1.6s var(--ease)}
 .js .hero-bg img{opacity:0}
 .hero.ready .hero-bg img{opacity:.42;transform:scale(1.04)}
 .hero-bg::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,var(--navy) 18%,rgba(10,23,48,.55) 55%,rgba(10,23,48,.25)),linear-gradient(0deg,var(--navy) 2%,transparent 40%),linear-gradient(180deg,rgba(10,23,48,.7),transparent 30%)}
-.hero-bg::after{content:"";position:absolute;inset:0;z-index:2;opacity:.18;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.hero-bg::after{content:"";position:absolute;inset:0;z-index:2;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
 .hero .eyebrow{display:flex;gap:10px;align-items:flex-start;margin-bottom:clamp(16px,2.4vw,28px)}
 .hero .eyebrow i{flex:none;margin-top:.45em;width:8px;height:8px;border-radius:50%;background:var(--red);box-shadow:0 0 0 0 rgba(226,59,51,.6);animation:pulse 2s infinite}
 @keyframes pulse{70%{box-shadow:0 0 0 10px rgba(226,59,51,0)}100%{box-shadow:0 0 0 0 rgba(226,59,51,0)}}
@@ -114,7 +114,7 @@ h1,h2,h3{margin:0}
 .hero-copy{grid-column:1/span 6}
 .hero-copy p{font-size:clamp(17px,1.4vw,20px);line-height:1.5;color:rgba(255,255,255,.82);max-width:32em}
 .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
-.timer{grid-column:8/-1;border:1px solid var(--line);background:rgba(255,255,255,.035);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);padding:22px 24px 20px;border-radius:4px}
+.timer{grid-column:8/-1;border:1px solid var(--line);background:rgba(16,34,66,.72);padding:22px 24px 20px;border-radius:4px}
 .timer-top{display:flex;justify-content:space-between;align-items:center;gap:12px}
 .timer-top button{background:none;border:0;color:var(--mute);font:500 13px var(--text);cursor:pointer;min-height:44px;padding:0;display:inline-flex;align-items:center;gap:6px}
 .timer-top button:hover{color:#fff}
@@ -143,7 +143,7 @@ h1,h2,h3{margin:0}
 }
 
 /* Marquee band */
-.marquee{background:var(--blue);color:#fff;overflow:hidden;white-space:nowrap;padding:18px 0;position:relative;z-index:2}
+.marquee{contain:paint;background:var(--blue);color:#fff;overflow:hidden;white-space:nowrap;padding:18px 0;position:relative;z-index:2}
 .marquee .row{display:inline-flex;gap:0;animation:mq 38s linear infinite;will-change:transform}
 .marquee span{font-family:var(--disp);font-stretch:68%;font-weight:800;text-transform:uppercase;font-size:clamp(30px,4vw,54px);line-height:1;padding-right:36px;display:inline-flex;align-items:center;gap:36px}
 .marquee span::after{content:"";width:14px;height:14px;background:var(--navy);transform:rotate(45deg)}
@@ -280,16 +280,16 @@ h1,h2,h3{margin:0}
 @media (max-width:900px){.proc-side{position:static;grid-column:1/-1;margin-bottom:48px}.steps{grid-column:1/-1}.step{grid-template-columns:1fr}}
 
 /* 06 Gallery */
-.gal{padding-block:clamp(72px,9vw,128px);overflow:hidden}
+.gal{padding-block:clamp(72px,9vw,128px);overflow:hidden;contain:paint}
 .gal .head{margin-bottom:clamp(36px,4vw,56px)}
-.g-row{display:flex;gap:14px;width:max-content;animation:mq 60s linear infinite}
+.g-row{display:flex;gap:14px;width:max-content;animation:mq 60s linear infinite;will-change:transform}
 .g-row+.g-row{margin-top:14px;animation-direction:reverse;animation-duration:70s}
 .g-row figure{margin:0;height:clamp(200px,22vw,300px);aspect-ratio:var(--ar);overflow:hidden;position:relative;background:var(--navy-2)}
 .g-row img{width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease),filter .6s}
 .g-row figure::after{content:"";position:absolute;inset:0;background:var(--navy);opacity:.18;transition:opacity .6s}
 .g-row figure:hover::after{opacity:0}
 .g-row figure:hover img{transform:scale(1.05)}
-.gal:hover .g-row{animation-play-state:paused}
+.g-row:hover{animation-play-state:paused}
 
 /* 07 Results (VSM blue field) */
 .res{background:var(--blue)}
@@ -326,7 +326,10 @@ h1,h2,h3{margin:0}
 .ftr .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 32px;align-items:center;padding-block:28px 40px;font-size:13px;color:var(--mute)}
 .ftr .fb{display:flex;align-items:center;gap:12px;color:#fff}
 .ftr img{width:36px;height:36px}
-.demo-tag{position:fixed;right:10px;bottom:10px;z-index:70;opacity:.75;pointer-events:none;background:rgba(10,23,48,.85);border:1px solid var(--line);color:var(--mute);font:600 11.5px var(--text);letter-spacing:.06em;text-transform:uppercase;padding:7px 10px;border-radius:3px;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.demo-tag{position:fixed;right:10px;bottom:10px;z-index:70;opacity:.75;pointer-events:none;background:rgba(10,23,48,.92);border:1px solid var(--line);color:var(--mute);font:600 11.5px var(--text);letter-spacing:.06em;text-transform:uppercase;padding:7px 10px;border-radius:3px}
+
+/* off-screen loops are paused (set from script) */
+.off,.off .row{animation-play-state:paused!important}
 
 </style>
 </head>
@@ -597,57 +600,84 @@ h1,h2,h3{margin:0}
     }, reduce ? 0 : 220);
   };
   const cam = $('.c-cam'), stageBox = $('.c-stage'), prog = $('.c-prog i');
-  const drawCourse = () => {
-    const r = course.getBoundingClientRect();
+  // layout values that only change on resize are measured once, not every frame
+  let narrow = false, kScale = 1, camW = 0;
+  const measure = () => {
+    const W = stageBox.clientWidth, H = stageBox.clientHeight;
+    narrow = W < 760; camW = W;
+    if (narrow) {
+      kScale = Math.max(0.52, Math.min(H / 330, 0.7));
+      svg.style.width = 1200 * kScale + 'px'; svg.style.height = 330 * kScale + 'px'; svg.style.maxHeight = 'none';
+      lbls.forEach(l => l.n.style.fontSize = '22px');
+    } else {
+      svg.style.width = svg.style.height = svg.style.maxHeight = ''; cam.style.transform = '';
+      lbls.forEach(l => l.n.style.fontSize = '');
+    }
+  };
+  let lastLen = -1;
+  const drawCourse = r => {
     const p = reduce ? 1 : clamp((-r.top) / (r.height - innerHeight));
     // every station gets an equal share of the scroll, however long its stretch of path is
     const seg = Math.min(4, Math.floor(p * 5)), f = p * 5 - seg;
     const len = bounds[seg] + (bounds[seg + 1] - bounds[seg]) * (p >= 1 ? 1 : f);
+    if (Math.abs(len - lastLen) < 0.5) return;
+    lastLen = len;
     const pt = fg.getPointAtLength(len);
     fg.style.strokeDashoffset = L - len;
     runner.setAttribute('cx', pt.x); runner.setAttribute('cy', pt.y);
     halo.setAttribute('cx', pt.x); halo.setAttribute('cy', pt.y);
+    const st = stageAt(pt.x);
     objs.forEach(o => o.n && o.n.classList.toggle('hit', pt.x >= o.x));
-    lbls.forEach((l, i) => l.n.classList.toggle('hit', stageAt(pt.x) >= i));
+    lbls.forEach((l, i) => l.n.classList.toggle('hit', st >= i));
     prog.style.setProperty('--p', p.toFixed(4));
-    showStage(reduce ? 4 : stageAt(pt.x));
-    // narrow screens: the drawing is wider than the screen, so the view follows the runner
-    const W = stageBox.clientWidth, H = stageBox.clientHeight;
-    if (W < 760) {
-      const k = Math.max(0.52, Math.min(H / 330, 0.7)), w = 1200 * k;
-      svg.style.width = w + 'px'; svg.style.maxHeight = 'none'; svg.style.height = 330 * k + 'px';
-      cam.style.transform = `translateX(${clamp(W / 2 - pt.x * k, W - w, 0).toFixed(1)}px)`;
-      svg.querySelectorAll('.lbl').forEach(t => t.style.fontSize = '22px');
-    } else { svg.style.width = ''; svg.style.height = ''; svg.style.maxHeight = ''; cam.style.transform = ''; svg.querySelectorAll('.lbl').forEach(t => t.style.fontSize = ''); }
+    showStage(reduce ? 4 : st);
+    if (narrow) cam.style.transform = `translateX(${clamp(camW / 2 - pt.x * kScale, camW - 1200 * kScale, 0).toFixed(1)}px)`;
   };
 
-  /* Scroll-linked pieces */
+  /* Scroll-linked pieces: read all positions first, then write, once per frame */
   const words = $$('[data-words] .w'), stmt = $('[data-words]');
   const par = $$('[data-par]');
   const heroImg = $('.hero-bg img');
-  let ticking = false;
+  let ticking = false, lastOn = -1;
   const frame = () => {
     ticking = false;
-    const y = scrollY;
-    hdr.classList.toggle('scrolled', y > 20);
-    if (!hdr.classList.contains('open')) hdr.classList.toggle('hide', y > 500 && y > lastY + 4);
-    if (y < lastY - 4) hdr.classList.remove('hide');
-    lastY = y;
-    // statement: words fill in as it passes the middle of the screen
+    const y = scrollY, vh = innerHeight;
     const sr = stmt.getBoundingClientRect();
-    const sp = reduce ? 1 : clamp((innerHeight * 0.85 - sr.top) / (sr.height + innerHeight * 0.4));
-    const on = Math.round(sp * words.length);
-    words.forEach((w, i) => w.classList.toggle('on', i < on));
-    if (!reduce) {
-      par.forEach(f => { const r = f.getBoundingClientRect(); const c = (r.top + r.height / 2 - innerHeight / 2) / innerHeight; f.style.transform = `translateY(${(c * 40 * f.dataset.par).toFixed(1)}px)`; });
-      if (y < innerHeight && hero.classList.contains('ready')) heroImg.style.transform = `scale(1.04) translateY(${(y * 0.18).toFixed(1)}px)`;
+    const cr = course.getBoundingClientRect();
+    const pr = par.map(f => f.getBoundingClientRect());
+    // writes
+    hdr.classList.toggle('scrolled', y > 20);
+    if (!hdr.classList.contains('open')) {
+      if (y > 500 && y > lastY + 4) hdr.classList.add('hide');
+      else if (y < lastY - 4 || y <= 500) hdr.classList.remove('hide');
     }
-    drawCourse();
+    lastY = y;
+    if (sr.bottom > -vh && sr.top < vh * 2) {
+      const sp = reduce ? 1 : clamp((vh * 0.85 - sr.top) / (sr.height + vh * 0.4));
+      const on = Math.round(sp * words.length);
+      if (on !== lastOn) {
+        const lo = Math.min(on, lastOn < 0 ? 0 : lastOn), hi = Math.max(on, lastOn < 0 ? words.length : lastOn);
+        for (let i = lo; i < hi; i++) words[i].classList.toggle('on', i < on);
+        lastOn = on;
+      }
+    }
+    if (!reduce) {
+      par.forEach((f, i) => { const r = pr[i]; if (r.bottom > -100 && r.top < vh + 100) f.style.transform = `translateY(${(((r.top + r.height / 2 - vh / 2) / vh) * 40 * f.dataset.par).toFixed(1)}px)`; });
+      if (y < vh && hero.classList.contains('ready')) heroImg.style.transform = `scale(1.04) translateY(${(y * 0.18).toFixed(1)}px)`;
+    }
+    if (cr.bottom > -50 && cr.top < vh + 50) drawCourse(cr);
   };
   const onScroll = () => { if (!ticking) { ticking = true; requestAnimationFrame(frame); } };
   addEventListener('scroll', onScroll, { passive: true });
-  addEventListener('resize', onScroll, { passive: true });
+  addEventListener('resize', () => { measure(); lastLen = -1; onScroll(); }, { passive: true });
+
+  /* Looping bands only run while on screen */
+  const loopObs = new IntersectionObserver(es => es.forEach(e => e.target.classList.toggle('off', !e.isIntersecting)));
+  $$('.marquee, .g-row, .scroll-cue').forEach(el => loopObs.observe(el));
+
   if (reduce) course.style.height = 'auto';
+  measure();
+  drawCourse(course.getBoundingClientRect());
   frame();
 }
 
